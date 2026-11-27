@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>Alex Morgan | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">AM</span>
+        <span>Alex Morgan</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="skills.html">Skills</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Alex Morgan<span>.</span></h1>
+          <p class="hero-role">Creative <strong>Web Developer</strong></p>
+          <p class="hero-text">I design and build thoughtful digital experiences that are clear, engaging, and easy to use.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View my work</a>
+            <a class="button button-secondary" href="#contact">Let's talk</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Profile">
+          <div class="portrait-frame">
+            <img src="images/profile.jpg" alt="Alex Morgan" onerror="this.closest('.portrait-frame').classList.add('fallback')">
+            <div class="portrait-fallback">AM</div>
+          </div>
+          <div class="experience-card">
+            <strong>3+</strong>
+            <span>Years of experience</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Get to know me</p>
+          <h2>About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <p>I am a web developer who enjoys turning complex ideas into simple, beautiful interfaces. My approach combines clean code, strong visual hierarchy, and attention to detail.</p>
+            <p>When I am not coding, you'll find me exploring new design trends, photographing city streets, or learning about emerging technologies.</p>
+          </div>
+          <div class="about-stats">
+            <div><strong>25+</strong><span>Projects completed</span></div>
+            <div><strong>12</strong><span>Happy clients</span></div>
+            <div><strong>8</strong><span>Technologies</span></div>
+            <div><strong>100%</strong><span>Dedication</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">What I do best</p>
+          <h2>Skills & Expertise</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>Frontend Development</h3>
+            <div class="skill"><div class="skill-meta"><span>HTML / CSS</span><span>95%</span></div><div class="progress"><span data-progress="95"></span></div></div>
+            <div class="skill"><div class="skill-meta"><span>JavaScript</span><span>88%</span></div><div class="progress"><span data-progress="88"></span></div></div>
+            <div class="skill"><div class="skill-meta"><span>React</span><span>82%</span></div><div class="progress"><span data-progress="82"></span></div></div>
+          </article>
+          <article class="skill-card">
+            <h3>Design & Tools</h3>
+            <div class="skill"><div class="skill-meta"><span>UI / UX Design</span><span>90%</span></div><div class="progress"><span data-progress="90"></span></div></div>
+            <div class="skill"><div class="skill-meta"><span>Figma</span><span>85%</span></div><div class="progress"><span data-progress="85"></span></div></div>
+            <div class="skill"><div class="skill-meta"><span>Git / GitHub</span><span>80%</span></div><div class="progress"><span data-progress="80"></span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">A selection of my work</p>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-preview preview-one"><span>01</span></div>
+            <div class="project-content">
+              <p class="project-type">Web Design / Development</p>
+              <h3>Studio Website</h3>
+              <p>A bold digital home for an independent creative studio.</p>
+              <a href="#" aria-label="View Studio Website project">View project <span>→</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-preview preview-two"><span>02</span></div>
+            <div class="project-content">
+              <p class="project-type">App / UI Design</p>
+              <h3>Focus Dashboard</h3>
+              <p>A calm productivity dashboard for planning meaningful work.</p>
+              <a href="#" aria-label="View Focus Dashboard project">View project <span>→</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-preview preview-three"><span>03</span></div>
+            <div class="project-content">
+              <p class="project-type">E-commerce / Development</p>
+              <h3>Modern Commerce</h3>
+              <p>A refined shopping experience built around a clean catalog.</p>
+              <a href="#" aria-label="View Modern Commerce project">View project <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Start a conversation</p>
+          <h2>Get In Touch</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Let's work together</h3>
+            <p>Have a project in mind or just want to say hello? Send me a message.</p>
+            <div class="contact-detail"><strong>Email</strong><a href="mailto:hello@example.com">hello@example.com</a></div>
+            <div class="contact-detail"><strong>Location</strong><span>New York, USA</span></div>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="field-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+                <small class="error" data-error="name"></small>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                <small class="error" data-error="email"></small>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <small class="error" data-error="message"></small>
+            </div>
+            <button class="button button-primary" type="submit">Send message</button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <a class="brand" href="#home"><span class="brand-mark">AM</span><span>Alex Morgan</span></a>
+      <p>© <span id="year"></span> Alex Morgan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
